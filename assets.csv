@@ -1,0 +1,4 @@
+id,name,type,owner
+1,web-prod,server,alice
+2,db-prod,server,bob
+3,laptop-01,workstation,carol

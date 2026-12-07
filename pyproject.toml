@@ -1,0 +1,23 @@
+[project]
+name = "findings-report"
+version = "0.1.0"
+description = "Risk-ranked report from assets and findings CSVs"
+readme = "README.md"
+authors = [
+    { name = "Raji Olatubosun Joshua", email = "rajiolatubosun@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff",
+    "mypy"
+]
+
+[project.scripts]
+findings-report = "findings_report.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
