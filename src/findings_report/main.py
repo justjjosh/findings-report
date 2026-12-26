@@ -7,7 +7,7 @@ def main() -> None:
     parser.add_argument("findings", help="Path to findings.csv")
     args = parser.parse_args()
 
-    #empty list to store asset names
+    #empty dict to store asset names
     asset_names = {}
     with open(args.assets) as f:
         assets = csv.DictReader(f)
@@ -22,7 +22,7 @@ def main() -> None:
         findings = csv.DictReader(f)
         for row in findings:
             if row["status"] == "open":
-                #get asset_id and severity fromt the row
+                #get asset_id and severity from the row
                 asset_id = row["asset_id"]
                 severity = row["severity"]
 
